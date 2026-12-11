@@ -1,39 +1,75 @@
-Hey there! I'm Shraddha Maurya 👋
+Aspiring Data Analyst | BCA Student
+
+Turning raw data into meaningful insights.
+
+---
+
+About Me
+
+Hello! I'm Shraddha, a BCA student interested in Data Analytics and Data Visualization.
+
+- 🎓 Pursuing BCA
+- 📊 Aspiring Data Analyst
+- 🌱 Currently learning Python, SQL & Power BI
+- 🔍 Interested in discovering patterns and insights from data
+- 🚀 Building practical projects and improving my analytical skills
+
+SHRADDHA MAURYA
 
 Aspiring Data Analyst | BCA Student
 
-Welcome to my GitHub profile! I'm passionate about exploring data, finding meaningful patterns, and turning raw data into actionable insights.
+Turning raw data into meaningful insights.
 
-👩‍💻 About Me
+---
 
-- 🎓 BCA Student
+About Me
+
+Hello! I'm Shraddha, a BCA student interested in Data Analytics and Data Visualization.
+
+- 🎓 Pursuing BCA
 - 📊 Aspiring Data Analyst
-- 🌱 Learning Python, SQL and Power BI
-- 💡 Interested in Data Analysis and Data Visualization
-- 🚀 Building practical projects to improve my skills
+- 🌱 Currently learning Python, SQL & Power BI
+- 🔍 Interested in discovering patterns and insights from data
+- 🚀 Building practical projects and improving my analytical skills
 
-🛠️ Tech Stack
+## Tech Stack
 
-- Languages: Python, SQL
-- Libraries: Pandas, NumPy, Matplotlib
-- Visualization: Power BI, Excel
-- Web: HTML, CSS
-- Tools: Jupyter Notebook, VS Code, Git, GitHub
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+Featured Projects
 
-📌 My Projects
+1. Sales Dashboard
 
-- Customer Churn Analysis – Python and Pandas
-- Sales Dashboard – Power BI
-- SQL Learning Journey – SQL practice and queries
+- Sales and customer data visualization.
+- KPI analysis using Power BI.
 
-🎯 My Goal
+2. SQL Learning Journey
 
-To become a skilled Data Analyst by continuously learning, practicing, and building real-world projects.
+- SQL queries and database practice.
+- Joins, aggregations and data manipulation.
 
-🤝 Connect With Me
-- LinkedIn: "Shraddha Maurya" (https://www.linkedin.com/in/shraddha-maurya-0a4228348/)
+3. Customer Churn Analysis
 
-Thanks for visiting my profile! 😊
-- LinkedIn: "Shraddha Maurya" (https://www.linkedin.com/in/shraddha-maurya-0a4228348/)
+- Data cleaning and preprocessing.
+- Exploratory data analysis using Python and Pandas.
 
-Thanks for visiting my profile! 😊
+Currently Learning
+
+- Data Analysis with Python
+- SQL for Data Analytics
+- Data Visualization
+- Machine Learning Fundamentals
+
+Connect With Me
+
+""LinkedIn" - (https://www.linkedin.com/in/shraddha-maurya-0a4228348/)
+
+---
+
+Learn. Build. Analyze. Grow.
+
